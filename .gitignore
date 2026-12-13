@@ -1,0 +1,8 @@
+# generated files
+output/
+__pycache__/
+.pytest_cache/
+
+# local environment and secrets
+.venv/
+.env
