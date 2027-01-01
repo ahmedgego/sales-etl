@@ -1,4 +1,4 @@
-# Sales ETL: raw CSV in, clean CSV out
+# Sales ETL: reads the raw sales CSV and writes a clean CSV
 from pathlib import Path
 
 import pandas as pd
