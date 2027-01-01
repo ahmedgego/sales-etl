@@ -27,7 +27,7 @@ def clean_quantity(df):
 
 def clean_price(df):
     df = df.copy()
-    text = df["unit_price"].astype(str)
+    text = df["unit_price"].astype(str).str.replace(",", "")
     df["unit_price"] = pd.to_numeric(text)
     return df
 
