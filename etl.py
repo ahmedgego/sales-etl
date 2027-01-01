@@ -13,7 +13,7 @@ def extract(path):
 
 def clean_city(df):
     df = df.copy()
-    df["city"] = df["city"].str.strip().str.title().fillna("Unknown")
+    df["city"] = df["city"].str.strip().str.title().fillna("Not Provided")
     return df
 
 
